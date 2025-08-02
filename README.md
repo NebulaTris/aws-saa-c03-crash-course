@@ -13,7 +13,7 @@ This is a suggested 2-day plan to quickly get up to speed.
 
 **Day 2: Practice & Final Revision**
 1.  **Practice Questions:** Go through all the questions in the `/exam_dumps` directory. This is crucial for understanding the exam format and question patterns. Analyze both the correct and incorrect answers to solidify your knowledge.
-2.  **Final Cheatsheet:** Read the cheatsheet in the `/cheatsheets` directory for a rapid-fire review of key concepts.
+2.  **Final Cheatsheet:** Read the cheatsheet in the `/cheatsheet` directory for a rapid-fire review of key concepts.
 3.  **Optional Review:** If you have time or need more clarity on specific topics, review the other materials in the `/notes` subdirectories.
 
 ## Repository Contents
@@ -22,7 +22,7 @@ This is a suggested 2-day plan to quickly get up to speed.
 * **/notes**: Various sets of notes, including detailed, course-based, and community-sourced materials.
 * **/mindmaps**: Visual mindmaps for a quick overview of services.
 * **/exam_dumps**: A collection of exam questions, solutions, and frequently recurring questions.
-* **/cheatsheets**: A concise cheatsheet for last-minute revision.
+* **/cheatsheet**: A concise cheatsheet for last-minute revision.
 
 Good luck!
 
@@ -32,8 +32,8 @@ Good luck!
 
 This repository is a collection of excellent resources created by the community. Full credit goes to the original authors:
 
-* **Notes & Practice Questions:** CodingNConcepts (Ashish Lahoti), Stephane Maarek, Whizlabs, Skillcertpro, Saloni Singh and a helpful Reddit user.
+* **Notes & Practice Questions:** [ CodingNConcepts (Ashish Lahoti)](https://codingnconcepts.com/tags/aws-certification/),[ Stephane Maarek ](https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/),[Whizlabs](https://www.whizlabs.com/aws-solutions-architect-associate/), [Skillcertpro](https://skillcertpro.com/),  and a [helpful Reddit thread](https://www.reddit.com/r/AWSCertifications/comments/1fqyxde/passed_aws_saa_in_4_weeks_973_score/) .
 * **Videos:** The respective creators of the YouTube videos linked within.
-* **Exam Dumps:** Iamrushabhshahh on GitHub.
-* **Mindmaps:** havoud on GitHub.
-* **Cheatsheet:** Saloni Singh on Medium.
+* **Exam Dumps:** [Iamrushabhshahh](https://github.com/Iamrushabhshahh/AWS-Certified-Solutions-Architect-Associate-SAA-C03-Exam-Dump-With-Solution) on GitHub.
+* **Mindmaps:** [havoud]( https://github.com/havoud/AWS-Solutions-Architect-Associate) on GitHub.
+* **Cheatsheet:** [Saloni Singh](https://medium.com/@singhsaloni890/aws-solutions-architect-associate-certification-cheatsheet-ca8ad6634380) on Medium.
