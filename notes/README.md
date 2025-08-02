@@ -10,19 +10,19 @@ This directory contains a collection of notes from various sources to help you p
 
 ## Available Notes
 
-* **[Detailed Notes](./detailed_notes.md)**
+* **[Detailed Notes](https://github.com/NebulaTris/aws-saa-c03-crash-course/blob/main/notes/detailed_notes.md)**
     * This is the core set of notes for your study, covering essential topics in depth. Sourced from CodingNConcepts.
 
-* **[Stephane Maarek's Course Slides](./Stephane%20Maarek_AWS%20Certified%20Solutions%20Architect%20Slides.pdf)**
+* **[Stephane Maarek's Course Slides](https://github.com/NebulaTris/aws-saa-c03-crash-course/blob/main/notes/Stephane%20Maarek_AWS%20Certified%20Solutions%20Architect%20Slides.pdf)**
     * Official slides from Stephane Maarek's highly-rated AWS SAA-C03 course.
 
-* **[Skillcertpro Master Cheat Sheet](./Skillcerpro_AWS_MasterCheatSheet.pdf)**
+* **[Skillcertpro Master Cheat Sheet](https://github.com/NebulaTris/aws-saa-c03-crash-course/blob/main/notes/Skillcerpro_AWS_MasterCheatSheet.pdf)**
     * A comprehensive cheatsheet for quick review of key services and facts.
 
-* **[Whizlabs Short Notes](./Whizlabs_shortnotes.pdf)**
+* **[Whizlabs Short Notes](https://github.com/NebulaTris/aws-saa-c03-crash-course/blob/main/notes/Whizlabs_shortnotes.pdf)**
     * Concise notes from Whizlabs, perfect for last-minute revision.
 
-* **[Community Notes from Reddit](./AWS_Notes_from_Reddit.pdf)**
+* **[Community Notes from Reddit](https://github.com/NebulaTris/aws-saa-c03-crash-course/blob/main/notes/AWS_Notes_from_Reddit.pdf)**
     * Helpful notes shared by a community member on Reddit after passing the exam.
 
 ***

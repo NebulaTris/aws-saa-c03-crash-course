@@ -3,8 +3,8 @@
 This directory contains exam dumps with solutions to help you practice for the real exam.
 
 * **AWS SAA-C03 Exam Dump with Solution:**
-    * [Questions](/AWS%20Certified%20Solutions%20Architect%20Associate%20SAA-C03.pdf)
-    * [Solutions](/Solutions.md)
+    * [Questions](https://github.com/NebulaTris/aws-saa-c03-crash-course/blob/main/exam_dumps/AWS%20Certified%20Solutions%20Architect%20Associate%20SAA-C03.pdf)
+    * [Solutions](https://github.com/NebulaTris/aws-saa-c03-crash-course/blob/main/exam_dumps/Solutions.md)
 
 * **Exam Questions:**
   * You can find additional questions with excellent explanations here : https://codingnconcepts.com/aws/aws-certified-solutions-architect-associate-exam-questions/
